@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Freestyle App</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Estilos personalizados -->
+    <style>
+        body {
+            background-color: #333333;
+            color: #FFFFFF;
+        }
+        .navbar {
+            background-color: #FFA500;
+        }
+        .btn-orange {
+            background-color: #FFA500;
+            border-color: #FFA500;
+        }
+        .btn-orange:hover {
+            background-color: #FFD700;
+            border-color: #FFD700;
+        }
+        .card {
+            background-color: #333333;
+            color: #FFFFFF;
+        }
+        .form-control {
+            background-color: #555555;
+            color: #FFFFFF;
+            border-color: #666666;
+        }
+        .form-control:focus {
+            background-color: #555555;
+            color: #FFFFFF;
+            border-color: #888888;
+            box-shadow: 0 0 0 0.25rem #FFA500;
+        }
+        .form-label {
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Freestyle App</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Rankings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Temporadas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Foro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Acceder</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-primary">Inicio de Sesión</div>
+                    <div class="card-body">
+                        <form action="login.php" method="post">
+                            <div class="mb-3">
+                                <label for="usuario" class="form-label">Usuario</label>
+                                <input type="text" class="form-control" id="usuario" name="usuario" placeholder="Ingresa tu usuario">
+                            </div>
+                            <div class="mb-3">
+                                <label for="contrasena" class="form-label">Contraseña</label>
+                                <input type="password" class="form-control" id="contrasena" name="contrasena" placeholder="Ingresa tu contraseña">
+                            </div>
+                            <button type="submit" class="btn btn-orange btn-block">Iniciar Sesión</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Freestyle App. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

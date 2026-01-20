@@ -1,0 +1,601 @@
+:root {
+  --lato: "Lato", sans-serif;
+}
+
+.lato {
+  font-family: "Lato", sans-serif;
+}
+
+.meno {
+  font-family: "meno-banner", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  font-family: "Lato", sans-serif;
+}
+
+nav,
+span,
+a,
+button {
+  font-family: "Fjalla One", sans-serif !important;
+}
+
+.logo--grande {
+  width: 50px;
+  position: relative;
+  top: -8px;
+  right: 22px;
+}
+
+.bases-container,
+.entrena-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.bases-container h1,
+.entrena-container h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.bases-container select,
+.bases-container button,
+.entrena-container select,
+.entrena-container button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.bases-container button,
+.entrena-container button {
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.bases-container button:hover,
+.entrena-container button:hover {
+  background-color: #0056b3;
+}
+
+.entrena-container .output {
+  margin-top: 50px;
+  font-size: 18px;
+  color: #333;
+}
+
+#output img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  background-color: #0F0F0F;
+  color: #F5F5F5;
+}
+
+.text--white {
+  color: #F5F5F5 !important;
+}
+
+.btn-orange {
+  background-color: #FFA500;
+  border-color: #FFA500;
+}
+
+.btn-orange:hover {
+  background-color: #FFD700;
+  border-color: #FFD700;
+}
+
+.feature-icon {
+  font-size: 3rem;
+  color: #FFA500;
+}
+
+.feature-title {
+  color: #FFFFFF;
+}
+
+.jumbotron {
+  background-color: #0a0a0a;
+  color: #FFFFFF;
+}
+
+.feature-description {
+  color: #CCCCCC;
+}
+
+footer {
+  background-color: #333333;
+  color: #FFFFFF;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.output {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.text-dark {
+  color: #333333 !important;
+}
+
+section {
+  margin: 3rem 0;
+}
+
+video.videoperfil {
+  width: 100%;
+}
+
+.navbar,
+.bg-primary {
+  background-color: #FFA500 !important;
+}
+
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.bald {
+  font-weight: 900;
+}
+
+#estilos--perfil .table {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  min-width: 100%;
+}
+
+#estilos--perfil .table th,
+#estilos--perfil .table td {
+  border: none;
+  vertical-align: middle;
+}
+
+#estilos--perfil .table thead {
+  background-color: #007bff;
+  color: #fff;
+}
+
+#estilos--perfil .table thead th {
+  border: none;
+}
+
+#estilos--perfil .table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+#estilos--perfil .table tbody tr:hover {
+  background-color: #e2e6ea;
+}
+
+#estilos--perfil .img-fluid {
+  max-width: 150px;
+  height: auto;
+}
+
+#estilos--perfil h2 {
+  color: #007bff;
+  margin-bottom: 30px;
+}
+
+#estilos--perfil .card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#estilos--perfil .card-body {
+  padding: 30px;
+}
+
+#estilos--perfil .concurso-finalizado {
+  background-color: #f8d7da !important;
+}
+
+#estilos--perfil .concurso-activo {
+  background-color: #d4edda;
+}
+
+#estilos--perfil img {
+  border-radius: 100px;
+}
+
+.ultimos-videos .video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.ultimos-videos .video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+.navbar--absolute {
+  position: absolute;
+  top: 92px;
+  left: 0;
+  right: 0;
+  background-color: rgba(6, 15, 32, 0);
+}
+
+.navbar.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(25, 25, 25 0.6);
+  background-color: rgba(25, 25, 25, 0.8);
+  z-index: 10;
+  padding: 10px 35px;
+}
+
+@media screen and (max-width:992px) {
+  #menu-header-menu {
+    height: 76vh;
+    justify-content: space-around;
+  }
+}
+
+a.usuario--enlace {
+  text-decoration: solid;
+  font-weight: 500;
+}
+
+a.usuario--enlace:hover {
+  text-decoration: solid;
+  font-weight: 400;
+  color: #0168d6;
+}
+
+  .nav-link {
+    text-align: center;
+    font-size: 18px;
+  }
+@media screen and (max-width:991px) {
+  .nav-link {
+    text-align: center;
+    font-size: 40px;
+  }
+
+  /* .navbar-collapse {
+    height: 85vh;
+  } */
+}
+
+.w-30 {
+  width: 30%;
+}
+
+.puntuacion {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+footer img {
+  width: 40px;
+}
+
+.border-bottom {
+  border-bottom: 1px solid white;
+}
+
+.select-votar {
+  width: 10%;
+}
+
+/* ================================= */
+/*  FIX DEFINITIVO VISTA TEMPORADAS  */
+/* ================================= */
+
+/* Card principal */
+.temporada-card {
+  background: linear-gradient(180deg, #1b1b1b, #0f0f0f) !important;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 1);
+  padding: 1.5rem;
+  transition: transform .1s ease, box-shadow .3s ease;
+}
+
+.temporada-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.75);
+}
+
+/* Título temporada */
+.temporada-card .card-title {
+  color: #ffa500;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Lista */
+.concursos-list {
+  background: transparent !important;
+}
+
+/* Concurso */
+.concurso-item {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  padding: 1.1rem 0;
+  color: #f5f5f5 !important;
+}
+
+.concurso-item:last-child {
+  border-bottom: none !important;
+}
+
+/* Nombre concurso */
+.concurso-item h6 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: .3rem;
+  color: #ffffff;
+}
+
+/* Texto secundario */
+.concurso-item p {
+  font-size: .85rem;
+  margin-bottom: .2rem;
+  color: #cfcfcf;
+}
+
+/* Estados */
+.estado {
+  display: inline-block;
+  margin-top: .6rem;
+  padding: .35rem .85rem;
+  border-radius: 999px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .4px;
+}
+
+/* En curso */
+.estado--activo {
+  background: rgba(0, 123, 255, .18);
+  color: #7db8ff;
+}
+
+/* Finalizado */
+.estado--finalizado {
+  background: rgba(40, 167, 69, .18);
+  color: #7ee2a8;
+}
+
+/* Responsive fino */
+@media (max-width: 768px) {
+  .temporada-card {
+    padding: 1.2rem;
+  }
+
+  .concurso-item h6 {
+    font-size: .95rem;
+  }
+
+  .concurso-item p {
+    font-size: .8rem;
+  }
+}
+
+/* ================================= */
+/*  MEJORA VISUAL CONCURSOS ACTIVOS  */
+/* ================================= */
+
+/* Card concursante */
+.card-concursante {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card-concursante:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Imagen */
+.card-concursante img {
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Cuerpo */
+.card-concursante .card-body {
+  padding: 1.2rem;
+}
+
+/* Nombre */
+.card-concursante .card-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: .3rem;
+}
+
+/* Puntuación (protagonista) */
+.card-concursante .puntuacion {
+  font-size: 3rem;
+  font-weight: 900;
+  /* color: #ffa500; */
+  line-height: 1;
+  margin-bottom: .8rem;
+}
+
+.puntuacion {
+  font-size: 3rem;
+  font-weight: 900;
+  /* color: #ffa500; */
+  line-height: 1;
+  margin-bottom: .8rem;
+}
+
+/* Botones */
+/* .card-concursante .botones {
+  gap: .4rem;
+}
+
+.card-concursante .btn {
+  font-size: .75rem;
+  padding: .4rem .6rem;
+} */
+
+/* Botón votar */
+.card-concursante .btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+/* Ya votado */
+.card-concursante .btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+/* Perfil */
+.card-concursante .btn-warning {
+  background-color: #ffa500;
+  border: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-concursante img {
+    height: 220px;
+  }
+
+  .card-concursante .puntuacion {
+    font-size: 2.4rem;
+  }
+}
+
+th,
+td {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 992px) {
+
+  th,
+  td {
+    font-size: 1rem;
+  }
+}
+/* ===================================== */
+/*  TABLAS ADMIN — RESPONSIVE + CENTER  */
+/* ===================================== */
+
+/* Centrado total */
+.admin-table th,
+.admin-table td {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+/* Ajustes generales */
+.admin-table {
+  font-size: 0.95rem;
+}
+
+/* Botones más compactos */
+.admin-table .btn {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.6rem;
+  white-space: nowrap;
+}
+
+/* Evitar que textos largos rompan la tabla */
+.admin-table td {
+  word-break: break-word;
+}
+
+/* Scroll horizontal limpio en móvil */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+  .admin-table {
+    font-size: 0.85rem;
+  }
+
+  .admin-table .btn {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-table th,
+  .admin-table td {
+    padding: 0.5rem;
+  }
+
+  /* Ocultar columnas menos importantes */
+  .admin-table th:nth-child(4),
+  .admin-table td:nth-child(4) {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-table {
+    font-size: 0.75rem;
+  }
+
+  /* Botones full width */
+  .admin-table .btn {
+    width: 100%;
+    margin-bottom: 0.3rem;
+  }
+}
